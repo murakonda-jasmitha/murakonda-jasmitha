@@ -125,8 +125,13 @@ This project is an interactive Streamlit-based Crop Recommendation System that s
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
+<a href="mailto:2401600051mca@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
 <!-- Add your LinkedIn -->
-
+<a href="https://www.linkedin.com/in/jasmitha-murakonda-97b60026a/">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
 <!-- Add your Portfolio -->
 
 <!-- Add your Email -->
