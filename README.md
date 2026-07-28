@@ -1,5 +1,8 @@
 <h1 align="center">Hi 👋, I'm Jaasmitha Murakonda</h1>
 <h3 align="center">Java Developer | Passionate about simple problem-solving apps</h3>
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&center=true&width=500&lines=Hi+I'm+Jaasmitha+Murakonda;Python+Full+Stack+Developer;Django+Learner;Open+Source+Contributor;Problem+Solver" alt="Typing SVG" />
+</p>
 
 ---
 
