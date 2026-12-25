@@ -77,11 +77,12 @@ Python Full Stack Developer • Machine Learning Enthusiast • Problem Solver
 
 # 🚀 Featured Projects
 
-### 💰 Inventory Management System
+### 💰 Inventory API
 
-A Python and MySQL-based Inventory Management System developed in Jupyter Notebook with owner and user modules, product management, and bill generation.
+A Python and MySQL-based Inventory Management System and a Full Stack application that was developed in VS Code with proper Authentication and Authorization, owner and user modules, product management, and bill generation.
+This is Application was deployed in on vercel, while using external database.
 
-🔗 https://github.com/murakonda-jasmitha/Inventory-Management-System
+🔗 [https://github.com/murakonda-jasmitha/Inventory_API]
 
 ---
 
@@ -105,16 +106,6 @@ Track daily and monthly expenses with an easy-to-use interface.
 This project is an interactive Streamlit-based Crop Recommendation System that suggests the most suitable crop based on soil nutrients and environmental conditions. It uses a trained machine learning model to analyze user inputs and provide accurate crop predictions along with confidence scores
 
 🔗 https://github.com/murakonda-jasmitha/crop-recommendation-using-ml
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=murakonda-jasmitha&theme=tokyo-night&hide_border=true"/>
-
-</p>
 
 ---
 # 🌐 Connect With Me
